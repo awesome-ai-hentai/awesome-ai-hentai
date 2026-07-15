@@ -127,6 +127,10 @@ If you have a potato computer, you might just have to use an online tool
 Most generous usage for a commericial tool, and reasonable selection of models.
 - Link: https://betterwaifu.com
 
+### Mistress.to
+Finetuned nsfw version of ANIMA used when generating anime images of characters. Specifically finetuned for Femdom dynamics.
+- Link: https://mistress.to
+
 ### Runpod
 You can run containers with the UIs I mentioned above, and it is easy to set up. Charges by the hour
 - Link: https://vast.io
